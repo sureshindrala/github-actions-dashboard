@@ -26,5 +26,5 @@ spring:
 app:
   name: i27academy DevOps Dashboard
   version: 1.0.0
-  description: Track deployments, pipeline runs, and service health across your engineering org
+  description: Track deployments, pipeline runs, and service health across your engineering organization
   environment: ${ENVIRONMENT:development}
