@@ -1,0 +1,21 @@
+ name: Pull request
+ on:
+    pull_request:
+ jobs:
+    show-information:
+        name: push trigger information
+        runs-on: ubuntu-latest
+        steps:
+        - name: show-trigger-information
+          run: |
+            echo "--------------------------"
+            echo "details of my workflow"
+            echo "event name is :       ${{ github.event_name }}"
+            echo "Repository name is:    ${{github.repository}}"
+            echo "Branch name is:        ${{github.ref_name}}"
+            echo "Actor is:              ${{github.actor}} "
+            echo "commit SHA is:          ${{github.sha}}"
+
+
+
+
