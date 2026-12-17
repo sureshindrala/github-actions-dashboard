@@ -1,7 +1,3 @@
 * this is a readme file for the java app.
-* Added some code here in readme 
-
-# some commitfd
-
-* Implemented some java depenedencies fixes
-* new fix 
+* Added code for pr workflow
+* Again added pr-feature branch
